@@ -1,0 +1,108 @@
+/* 全体 */
+body {
+  margin: 0;
+  background-color: #f4f6f0;
+  color: #333;
+  font-family: "Yu Gothic", "Meiryo", sans-serif;
+  line-height: 1.8;
+}
+
+/* ヘッダー */
+header {
+  background-color: #4a6b4f;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+  letter-spacing: 0.05em;
+}
+header p {
+  margin: 8px 0 20px;
+}
+
+/* ナビゲーション */
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* メイン */
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+section {
+  margin: 48px 0;
+}
+h2 {
+  color: #4a6b4f;
+  border-bottom: 2px solid #a8835f;
+  padding-bottom: 6px;
+}
+
+/* 写真 */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* 表 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+th,
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #d8ddd2;
+  text-align: left;
+}
+th {
+  background-color: #e6ece0;
+}
+#info th {
+  width: 8em;
+}
+
+/* フッター */
+footer {
+  background-color: #3e5943;
+  color: #fff;
+  text-align: center;
+  padding: 24px 20px;
+}
+footer h2 {
+  color: #fff;
+  border: none;
+  font-size: 1.2rem;
+  margin: 0 0 12px;
+}
+footer ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding: 0;
+  list-style: none;
+}
+footer a {
+  color: #fff;
+}
